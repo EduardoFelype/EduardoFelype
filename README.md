@@ -12,7 +12,7 @@
 
 <hr>
 
-<p>Formando em <strong>Engenharia de Software na Uniceplac</strong>. Passei pela <strong>Telebras</strong> criando automações e trabalhando com dados. Desenvolvo aplicações web e projetos de segurança, com <strong>Python e JavaScript</strong> como principais linguagens.</p>
+<p>Formado em <strong>Engenharia de Software na Uniceplac</strong>. Passei pela <strong>Telebras</strong> criando automações e trabalhando com dados. Desenvolvo aplicações web e projetos de segurança, com <strong>Python e JavaScript</strong> como principais linguagens.</p>
 
 <h2>🧩 Tecnologias</h2>
 
